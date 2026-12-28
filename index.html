@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="صفحة هبوط عربية مبنية بـ HTML و Tailwind CSS">
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
          <style type="text/tailwindcss">
         @theme {
@@ -14,10 +15,10 @@
         <link rel="stylesheet" href="tailwind.css">
         <title>Website | Practice</title>
     </head>
-    <body class="bg-white flex flex-col justify-center items-center text-center h-[100vh] w-[100vw]">
+    <body class="bg-white flex flex-col justify-center items-center text-center min-h-screen w-full px-4 py-8">
         <main class="flex flex-col max-w-[1165px] justify-center items-center">
-            <p class="font-aref w-[135px] h-[30px] font-bold leading-[16px]">سابقون – التقنية برؤية عربية</p>
-            <p class="font-tajawal h-[279px] px-2 text-[64px]/[93px] max-w-[1165px] mb-1 text-[#626262] text-center font-extrabold tracking-[-3.5px]">
+            <p class="font-aref max-w-[135px] font-bold leading-[16px]">سابقون – التقنية برؤية عربية</p>
+            <p class="font-tajawal px-2 py-4 text-[34px]/[50px] md:text-[48px]/[70px] lg:text-[64px]/[93px] max-w-[1165px] mb-1 text-[#626262] text-center font-extrabold tracking-[-1px] lg:tracking-[-3.5px]">
                 مستقبل علامتك التجارية يبدأ من هنا
                 بدعم تقني، <span class="text-[#33C5FF] relative">تفكير إبداعي</span> ، وتنفيذ لا يرضى بأقل من التميز.
             </p>
@@ -27,7 +28,7 @@
                 مع استخدام أدوات الذكاء الاصطناعي بذكاء
                 دون الاعتماد الكلي عليه لنضمن إنك دايماً سابق بخطوة.
             </p>
-            <div class="max-w-[513px] flex flex-row gap-5 mt-5 justify-between">
+            <div class="max-w-[513px] flex flex-col sm:flex-row gap-5 mt-5 justify-between">
                 <button class="relative text-[20px]/[30px] max-w-[265px] px-10 rounded-[6px] py-5 
                 bg-[#33C5FF] text-white font-cairo font-semibold 
                 transition-all duration-300 ease-out 
@@ -51,11 +52,11 @@
             </div>
         </main>
 
-        <footer class="flex flex-col justify-center w-[970.5px] mt-5 h-[149px] relative">
+        <footer class="flex flex-col justify-center w-full max-w-[970.5px] mt-10 relative">
             <p class="font-cairo text-[16px]/[22px] mb-5 text-[#777777] tracking-[-2%]">
                 النجاح لا يحتاج تقنيات وأدوات بقدر ما يحتاج فريق يفهمك، يفكر معك ويأسس طموحك ويبني مشروعك على المدى البعيد
             </p>
-            <div class="flex flex-row justify-around">
+            <div class="flex flex-row flex-wrap justify-center lg:justify-around items-center gap-6">
                 <img src="images/halqah.svg" alt="images/halqah">
                 <img src="images/credit.svg" alt="credit">
                 <img src="images/american-university.svg" alt="american-university">
